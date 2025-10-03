@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+struct Data {
+    int *p;
+};
+
+int main() {
+    int x=10;
+    struct Data d;
+    d.p=&x;
+    *d.p=20;
+    printf("%d\n", x);
+}

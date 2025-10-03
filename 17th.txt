@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int add(int a,int b){return a+b;}
+int sub(int a,int b){return a-b;}
+int mul(int a,int b){return a*b;}
+
+int main() {
+    int a=5,b=3,choice;
+    int (*op)(int,int);
+    scanf("%d",&choice);
+    if(choice==1) op=add;
+    else if(choice==2) op=sub;
+    else op=mul;
+    printf("%d\n", op(a,b));
+}

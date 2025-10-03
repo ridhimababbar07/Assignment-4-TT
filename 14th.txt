@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    char names[5][20];
+    char *p[5];
+    for(int i=0;i<5;i++) {
+        scanf("%s", names[i]);
+        p[i]=names[i];
+    }
+    for(int i=0;i<5;i++)
+        printf("%s\n", p[i]);
+}

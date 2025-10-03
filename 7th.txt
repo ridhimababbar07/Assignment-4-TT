@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int helper(int x) { return x*x; }
+
+int main() {
+    int (*fp)(int) = helper;
+    printf("%d\n", fp(5));
+    return 0;
+}

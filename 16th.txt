@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+union Data { int i; float f; };
+
+struct Container {
+    char type;
+    union Data d;
+};
+
+int main() {
+    struct Container c;
+    c.type='i'; c.d.i=5;
+    printf("%d\n", c.d.i);
+    c.type='f'; c.d.f=3.14;
+    printf("%.2f\n", c.d.f);
+}
